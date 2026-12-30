@@ -79,10 +79,10 @@
       subtitle: 'IoT Engineer · Team Project (8 anggota) · Mar – Des 2026',
       tech: ['Swift', 'SwiftUI', 'Swift Testing', 'SwiftData', 'CloudKit', 'WeatherKit', 'MapKit', 'CoreML', 'C++', 'CoreBluetooth'],
       images: [
-        { src: './assets/krops image 1.png', alt: 'Tampilan aplikasi mobile Krops 1' },
-        { src: './assets/krops image 2.png', alt: 'Tampilan aplikasi mobile Krops 2' },
-        { src: './assets/krops image 3.png', alt: 'Tampilan aplikasi mobile Krops 3' },
-        { src: './assets/krops desktop.png', alt: 'Tampilan aplikasi macOS desktop Krops' }
+        { src: './assets/images/krops-image-1.png', alt: 'Tampilan aplikasi mobile Krops 1' },
+        { src: './assets/images/krops-image-2.png', alt: 'Tampilan aplikasi mobile Krops 2' },
+        { src: './assets/images/krops-image-3.png', alt: 'Tampilan aplikasi mobile Krops 3' },
+        { src: './assets/images/krops-desktop.png', alt: 'Tampilan aplikasi macOS desktop Krops' }
       ],
       sections: [
         {
@@ -120,8 +120,8 @@
       subtitle: 'iOS Developer · Solo Project · 2026',
       tech: ['Apple Vision Framework', 'CoreML', 'SwiftUI'],
       images: [
-        { src: './assets/push up tracker image 1.png', alt: 'Tampilan Push-Up Tracker — Fase UP' },
-        { src: './assets/push up tracker image 2.png', alt: 'Tampilan Push-Up Tracker — Fase DOWN' }
+        { src: './assets/images/push-up-tracker-image-1.png', alt: 'Tampilan Push-Up Tracker — Fase UP' },
+        { src: './assets/images/push-up-tracker-image-2.png', alt: 'Tampilan Push-Up Tracker — Fase DOWN' }
       ],
       sections: [
         {
@@ -144,9 +144,9 @@
       subtitle: 'Game Component Developer · Team Project · 2026',
       tech: ['AppIntents', 'UserNotifications', 'SwiftUI', 'Gamification'],
       images: [
-        { src: './assets/redire image 1.png', alt: 'Tampilan aplikasi Redire 1' },
-        { src: './assets/redire image 2.png', alt: 'Tampilan aplikasi Redire 2' },
-        { src: './assets/redire image 3.png', alt: 'Tampilan aplikasi Redire 3' }
+        { src: './assets/images/redire-image-1.png', alt: 'Tampilan aplikasi Redire 1' },
+        { src: './assets/images/redire-image-2.png', alt: 'Tampilan aplikasi Redire 2' },
+        { src: './assets/images/redire-image-3.png', alt: 'Tampilan aplikasi Redire 3' }
       ],
       sections: [
         {
@@ -169,9 +169,9 @@
       subtitle: 'UI/UX Designer · Team Project · 2026',
       tech: ['Speech Framework', 'AVFoundation', 'SwiftUI'],
       images: [
-        { src: './assets/pitching image 1.png', alt: 'Tampilan aplikasi Spitch 1' },
-        { src: './assets/pitching image 2.png', alt: 'Tampilan aplikasi Spitch 2' },
-        { src: './assets/pitching image 3.png', alt: 'Tampilan aplikasi Spitch 3' }
+        { src: './assets/images/pitching-image-1.png', alt: 'Tampilan aplikasi Spitch 1' },
+        { src: './assets/images/pitching-image-2.png', alt: 'Tampilan aplikasi Spitch 2' },
+        { src: './assets/images/pitching-image-3.png', alt: 'Tampilan aplikasi Spitch 3' }
       ],
       sections: [
         {
@@ -194,8 +194,8 @@
       subtitle: 'iOS Developer · Solo Project · 2026',
       tech: ['CoreMotion', 'Screen Time API', 'ManagedSettings', 'SwiftUI'],
       images: [
-        { src: './assets/m2u image 1.png', alt: 'Tampilan aplikasi Move2Unlock 1' },
-        { src: './assets/m2u image 2.png', alt: 'Tampilan aplikasi Move2Unlock 2' }
+        { src: './assets/images/m2u-image-1.png', alt: 'Tampilan aplikasi Move2Unlock 1' },
+        { src: './assets/images/m2u-image-2.png', alt: 'Tampilan aplikasi Move2Unlock 2' }
       ],
       sections: [
         {
@@ -218,8 +218,8 @@
       subtitle: 'iOS Developer · Team Project · 2026',
       tech: ['ARKit', 'CoreMotion', 'SwiftUI'],
       images: [
-        { src: './assets/kenbo image 1.png', alt: 'Tampilan aplikasi Kenbo 1' },
-        { src: './assets/kenbo image 2.png', alt: 'Tampilan aplikasi Kenbo 2' }
+        { src: './assets/images/kenbo-image-1.png', alt: 'Tampilan aplikasi Kenbo 1' },
+        { src: './assets/images/kenbo-image-2.png', alt: 'Tampilan aplikasi Kenbo 2' }
       ],
       sections: [
         {
@@ -238,8 +238,8 @@
       subtitle: 'Quality Assurance Engineer · Mar 2024 – Jun 2025 · Skala 3.000+ pengguna aktif',
       tech: ['Azure DevOps', 'Postman', 'SQL Server'],
       images: [
-        { src: './assets/buma image 1.png', alt: 'Tampilan Enterprise E-Recruitment Platform 1' },
-        { src: './assets/buma image 2.png', alt: 'Tampilan Enterprise E-Recruitment Platform 2' }
+        { src: './assets/images/buma-image-1.png', alt: 'Tampilan Enterprise E-Recruitment Platform 1' },
+        { src: './assets/images/buma-image-2.png', alt: 'Tampilan Enterprise E-Recruitment Platform 2' }
       ],
       liveSystems: ['career-dev.bukitmakmur.com', 'bspace2-fe-dev.bukitmakmur.com'],
       sections: [
@@ -265,8 +265,8 @@
       subtitle: 'System Analyst · Jan – Jun 2024 · Domain BI, ETL & Pelaporan Keuangan',
       tech: ['BRD / FSD', 'System Blueprint', 'Wireframe', 'Data Validation Rules'],
       images: [
-        { src: './assets/BI image 1.png', alt: 'Tampilan BI Portal — Analisis dan Blueprint Sistem 1' },
-        { src: './assets/BI image 2.png', alt: 'Tampilan BI Portal — Analisis dan Blueprint Sistem 2' }
+        { src: './assets/images/bi-image-1.png', alt: 'Tampilan BI Portal — Analisis dan Blueprint Sistem 1' },
+        { src: './assets/images/bi-image-2.png', alt: 'Tampilan BI Portal — Analisis dan Blueprint Sistem 2' }
       ],
       sections: [
         {
@@ -290,8 +290,8 @@
       subtitle: 'Web Developer · Mar – Des 2023 · Domain BI, ETL & Pelaporan Operasional',
       tech: ['PHP', 'JavaScript', 'SQL', 'Automated ETL'],
       images: [
-        { src: './assets/BI image 1.png', alt: 'Tampilan BI Portal — Automated ETL dan Dashboard 1' },
-        { src: './assets/BI image 2.png', alt: 'Tampilan BI Portal — Automated ETL dan Dashboard 2' }
+        { src: './assets/images/bi-image-1.png', alt: 'Tampilan BI Portal — Automated ETL dan Dashboard 1' },
+        { src: './assets/images/bi-image-2.png', alt: 'Tampilan BI Portal — Automated ETL dan Dashboard 2' }
       ],
       sections: [
         {
@@ -333,9 +333,9 @@
       subtitle: 'Skripsi / Penelitian Akademik (Teknik Komputer) · 2020 – 2021',
       tech: ['Mikrokontroler', 'Bahasa C', 'Sensor', 'Android'],
       images: [
-        { src: './assets/skripsi 2.png', alt: 'Tampilan prototipe Automated Plant Factory Control System' },
-        { src: './assets/skripsi android.png', alt: 'Tampilan aplikasi Android Automated Plant Factory Control System 1' },
-        { src: './assets/skripsi android 2.png', alt: 'Tampilan aplikasi Android Automated Plant Factory Control System 2' }
+        { src: './assets/images/skripsi-2.png', alt: 'Tampilan prototipe Automated Plant Factory Control System' },
+        { src: './assets/images/skripsi-android.png', alt: 'Tampilan aplikasi Android Automated Plant Factory Control System 1' },
+        { src: './assets/images/skripsi-android-2.png', alt: 'Tampilan aplikasi Android Automated Plant Factory Control System 2' }
       ],
       sections: [
         {
