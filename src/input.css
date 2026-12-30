@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "K2D", ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: #121212;
+  --color-accent: #fd6f00;
+  --color-accent-end: #e46400;
+  --color-muted: #959595;
+  --color-subtle: #707070;
+  --color-dim: #575757;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #121212;
+    color: #959595;
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #121212;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  :is(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid #fd6f00;
+    outline-offset: 2px;
+  }
+}
+
+.text-gradient-logo {
+  background-image: linear-gradient(to right, #fa6e00, #e60026);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-hero {
+  background-image: linear-gradient(92.94deg, #984300 0.34%, #fd6f00 42.06%, #ca5900 90.34%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-accent {
+  background-image: linear-gradient(99.27deg, rgb(253, 111, 0) 3.1%, rgb(228, 100, 0) 94.54%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gradient-accent {
+  background-image: linear-gradient(104deg, rgb(253, 111, 0) 3.1%, rgb(228, 100, 0) 94.54%);
+}
+
+/* Visually hidden utility keeping elements in the accessibility tree */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Wrapped filter & tag pills balance */
+.pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+}
+
+/* Native Modal Dialog with scroll containment & top-layer styling */
+dialog.project-dialog {
+  margin: auto;
+  max-inline-size: min(92vw, 48rem);
+  max-block-size: 88dvh;
+  inline-size: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  background-color: #181818;
+  color: #d4d4d4;
+  padding: 0;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.75);
+}
+
+dialog.project-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.project-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.project-dialog::backdrop {
+  background-color: rgba(8, 8, 8, 0.78);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.dialog-scroll-body {
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #111111 !important;
+  }
+  header,
+  #portfolio,
+  #contact,
+  footer,
+  dialog,
+  #action-toast {
+    display: none !important;
+  }
+}
